@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import io
 import calendar
-from ortools.sat.python import cp_model
 
 st.set_page_config(page_title="看護師勤務表 自動作成アプリ", layout="wide")
 
